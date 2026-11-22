@@ -36,78 +36,28 @@ export const cinemaEras: CinemaEra[] = [
     }
   },
   {
-    "id": "general-TNwi-jYZ5Io",
-    "youtubeId": "TNwi-jYZ5Io",
+    "id": "general-LBlb1zwGNSo",
+    "youtubeId": "LBlb1zwGNSo",
     "category": "general",
     "era": {
       "en": "General Documentaries",
       "id": "Dokumenter Sejarah"
     },
     "title": {
-      "en": "FILM DOKUMENTER PROGRAM TRANSMIGRASI INDONESIA TAHUN 1982",
-      "id": "FILM DOKUMENTER PROGRAM TRANSMIGRASI INDONESIA TAHUN 1982"
+      "en": "Video Dokumenter, Sejarah Revolusi Indonesia setelah Kemerdekaan",
+      "id": "Video Dokumenter, Sejarah Revolusi Indonesia setelah Kemerdekaan"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "Bagaimana Indonesia menghadapi persoalan kepadatan penduduk, kemiskinan, dan keterbatasan lahan pertanian pada tahun ......",
-      "id": "Bagaimana Indonesia menghadapi persoalan kepadatan penduduk, kemiskinan, dan keterbatasan lahan pertanian pada tahun ......"
+      "en": "Video Dokumenter, Sejarah Revolusi Indonesia setelah kemerdekaan Soekarno adalah sosok pemimpin Besar Revolusi ......",
+      "id": "Video Dokumenter, Sejarah Revolusi Indonesia setelah kemerdekaan Soekarno adalah sosok pemimpin Besar Revolusi ......"
     },
     "narration": {
-      "en": "Watch this video: FILM DOKUMENTER PROGRAM TRANSMIGRASI INDONESIA TAHUN 1982",
-      "id": "Tonton video ini: FILM DOKUMENTER PROGRAM TRANSMIGRASI INDONESIA TAHUN 1982"
-    }
-  },
-  {
-    "id": "general-s5NmktySAVg",
-    "youtubeId": "s5NmktySAVg",
-    "category": "general",
-    "era": {
-      "en": "General Documentaries",
-      "id": "Dokumenter Sejarah"
-    },
-    "title": {
-      "en": "Sejarah evolusi Bumi: Mengisahkan kembali asal usul terbentuknya plane",
-      "id": "Sejarah evolusi Bumi: Mengisahkan kembali asal usul terbentuknya plane"
-    },
-    "year": {
-      "en": "Documentary",
-      "id": "Dokumenter"
-    },
-    "synopsis": {
-      "en": "Bumi memengaruhi seluruh kehidupan di planet kita. Begitu pula hewan, tumbuhan, dan materi tak bernyawa juga memengaruhi ......",
-      "id": "Bumi memengaruhi seluruh kehidupan di planet kita. Begitu pula hewan, tumbuhan, dan materi tak bernyawa juga memengaruhi ......"
-    },
-    "narration": {
-      "en": "Watch this video: Sejarah evolusi Bumi: Mengisahkan kembali asal usul terbentuknya plane",
-      "id": "Tonton video ini: Sejarah evolusi Bumi: Mengisahkan kembali asal usul terbentuknya plane"
-    }
-  },
-  {
-    "id": "general-UuDvUhxWXwk",
-    "youtubeId": "UuDvUhxWXwk",
-    "category": "general",
-    "era": {
-      "en": "General Documentaries",
-      "id": "Dokumenter Sejarah"
-    },
-    "title": {
-      "en": "UNDERSTANDING TAN MALAKA IN 56 MINUTES",
-      "id": "UNDERSTANDING TAN MALAKA IN 56 MINUTES"
-    },
-    "year": {
-      "en": "Documentary",
-      "id": "Dokumenter"
-    },
-    "synopsis": {
-      "en": "If youd like to collaborate, please contact us via email at lasakadarmagmail.com\n\nKamar Film Backup Channel\nhttps://www ......",
-      "id": "If youd like to collaborate, please contact us via email at lasakadarmagmail.com\n\nKamar Film Backup Channel\nhttps://www ......"
-    },
-    "narration": {
-      "en": "Watch this video: UNDERSTANDING TAN MALAKA IN 56 MINUTES",
-      "id": "Tonton video ini: UNDERSTANDING TAN MALAKA IN 56 MINUTES"
+      "en": "Watch this video: Video Dokumenter, Sejarah Revolusi Indonesia setelah Kemerdekaan",
+      "id": "Tonton video ini: Video Dokumenter, Sejarah Revolusi Indonesia setelah Kemerdekaan"
     }
   },
   {
@@ -136,12 +86,12 @@ export const cinemaEras: CinemaEra[] = [
     }
   },
   {
-    "id": "war-glH8dvLi0ks",
+    "id": "general-glH8dvLi0ks",
     "youtubeId": "glH8dvLi0ks",
-    "category": "war",
+    "category": "general",
     "era": {
-      "en": "Independence War",
-      "id": "Perjuangan Kemerdekaan"
+      "en": "General Documentaries",
+      "id": "Dokumenter Sejarah"
     },
     "title": {
       "en": "Film Dokumenter Perang Kemerdekaan Indonesia 1945–1949",
@@ -158,6 +108,31 @@ export const cinemaEras: CinemaEra[] = [
     "narration": {
       "en": "Watch this video: Film Dokumenter Perang Kemerdekaan Indonesia 1945–1949",
       "id": "Tonton video ini: Film Dokumenter Perang Kemerdekaan Indonesia 1945–1949"
+    }
+  },
+  {
+    "id": "general-XFGXz_7PbVM",
+    "youtubeId": "XFGXz_7PbVM",
+    "category": "general",
+    "era": {
+      "en": "General Documentaries",
+      "id": "Dokumenter Sejarah"
+    },
+    "title": {
+      "en": "TIRTA 2021 - Mengenal Hindu Bali  Documentary Film [4K]",
+      "id": "TIRTA 2021 - Mengenal Hindu Bali  Documentary Film [4K]"
+    },
+    "year": {
+      "en": "Documentary",
+      "id": "Dokumenter"
+    },
+    "synopsis": {
+      "en": "Instagram : irwandiferry Dua pertanyaan yang mendasari konten ini, 1.Mengapa di Pulau Bali mayoritas Masyarakat menganut ......",
+      "id": "Instagram : irwandiferry Dua pertanyaan yang mendasari konten ini, 1.Mengapa di Pulau Bali mayoritas Masyarakat menganut ......"
+    },
+    "narration": {
+      "en": "Watch this video: TIRTA 2021 - Mengenal Hindu Bali  Documentary Film [4K]",
+      "id": "Tonton video ini: TIRTA 2021 - Mengenal Hindu Bali  Documentary Film [4K]"
     }
   },
   {
@@ -186,78 +161,103 @@ export const cinemaEras: CinemaEra[] = [
     }
   },
   {
-    "id": "war-LBh3quIaTsI",
-    "youtubeId": "LBh3quIaTsI",
+    "id": "war-NsUtZw95UK0",
+    "youtubeId": "NsUtZw95UK0",
     "category": "war",
     "era": {
       "en": "Independence War",
       "id": "Perjuangan Kemerdekaan"
     },
     "title": {
-      "en": "Perang Kemerdekaan Indonesia - DOKUMENTER PERANG DINGIN",
-      "id": "Perang Kemerdekaan Indonesia - DOKUMENTER PERANG DINGIN"
+      "en": "HISTORY OF THE INDONESIAN NATIONS STRUGGLE 1942-1950",
+      "id": "HISTORY OF THE INDONESIAN NATIONS STRUGGLE 1942-1950"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "Serial kami tentang sejarah periode Perang Dingin berlanjut dengan dokumenter tentang sejarah Indonesia setelah Perang Dunia ......",
-      "id": "Serial kami tentang sejarah periode Perang Dingin berlanjut dengan dokumenter tentang sejarah Indonesia setelah Perang Dunia ......"
+      "en": "The Republic of Indonesia began with the entry of the Allies, accompanied by the Netherlands, in this case the Nederlandsch ......",
+      "id": "The Republic of Indonesia began with the entry of the Allies, accompanied by the Netherlands, in this case the Nederlandsch ......"
     },
     "narration": {
-      "en": "Watch this video: Perang Kemerdekaan Indonesia - DOKUMENTER PERANG DINGIN",
-      "id": "Tonton video ini: Perang Kemerdekaan Indonesia - DOKUMENTER PERANG DINGIN"
+      "en": "Watch this video: HISTORY OF THE INDONESIAN NATIONS STRUGGLE 1942-1950",
+      "id": "Tonton video ini: HISTORY OF THE INDONESIAN NATIONS STRUGGLE 1942-1950"
     }
   },
   {
-    "id": "war-LrsVxmTFhHY",
-    "youtubeId": "LrsVxmTFhHY",
+    "id": "war-nliGzgSRZ0Y",
+    "youtubeId": "nliGzgSRZ0Y",
     "category": "war",
     "era": {
       "en": "Independence War",
       "id": "Perjuangan Kemerdekaan"
     },
     "title": {
-      "en": "Video Asli Perang Kemerdekaan Indonesia 1945 1949 Versi Lengkap",
-      "id": "Video Asli Perang Kemerdekaan Indonesia 1945 1949 Versi Lengkap"
+      "en": "Indonesia Merdeka  Dokumenter Belanda tentang Perang Kemerdekaan Indon",
+      "id": "Indonesia Merdeka  Dokumenter Belanda tentang Perang Kemerdekaan Indon"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "Sejarah Indonesia selama 1945—1949 dimulai dengan masuknya Sekutu diboncengi oleh Belanda ke berbagai wilayah ......",
-      "id": "Sejarah Indonesia selama 1945—1949 dimulai dengan masuknya Sekutu diboncengi oleh Belanda ke berbagai wilayah ......"
+      "en": "Indonesia Merdeka  Dokumenter Belanda tentang Perang Kemerdekaan Indonesia Bagian 1 Sebuah dokumenter yang ......",
+      "id": "Indonesia Merdeka  Dokumenter Belanda tentang Perang Kemerdekaan Indonesia Bagian 1 Sebuah dokumenter yang ......"
     },
     "narration": {
-      "en": "Watch this video: Video Asli Perang Kemerdekaan Indonesia 1945 1949 Versi Lengkap",
-      "id": "Tonton video ini: Video Asli Perang Kemerdekaan Indonesia 1945 1949 Versi Lengkap"
+      "en": "Watch this video: Indonesia Merdeka  Dokumenter Belanda tentang Perang Kemerdekaan Indon",
+      "id": "Tonton video ini: Indonesia Merdeka  Dokumenter Belanda tentang Perang Kemerdekaan Indon"
     }
   },
   {
-    "id": "war-pTyMa-xanJE",
-    "youtubeId": "pTyMa-xanJE",
+    "id": "war-6bslntO0auI",
+    "youtubeId": "6bslntO0auI",
     "category": "war",
     "era": {
       "en": "Independence War",
       "id": "Perjuangan Kemerdekaan"
     },
     "title": {
-      "en": "Kisah kemerdekaan Indonesia lebih brutal dari yang Anda bayangkan",
-      "id": "Kisah kemerdekaan Indonesia lebih brutal dari yang Anda bayangkan"
+      "en": "Film DOKUMENTASI SEJARAH PERJUANGAN BANGSA INDONESIA TAHUN 1945 -1949",
+      "id": "Film DOKUMENTASI SEJARAH PERJUANGAN BANGSA INDONESIA TAHUN 1945 -1949"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "Indonesia tidak hanya dijajah. Ia dianiaya, diduduki, kelaparan, dan kemudian dipaksa membayar untuk kebebasannya sendiri. Ini ......",
-      "id": "Indonesia tidak hanya dijajah. Ia dianiaya, diduduki, kelaparan, dan kemudian dipaksa membayar untuk kebebasannya sendiri. Ini ......"
+      "en": "KOMUNITAS CINTA PEJUANG INDONESIA KCPI “Komunitas Penggiat Sejarah Perjuangan Bangsa dan sahabat para Pejuang ......",
+      "id": "KOMUNITAS CINTA PEJUANG INDONESIA KCPI “Komunitas Penggiat Sejarah Perjuangan Bangsa dan sahabat para Pejuang ......"
     },
     "narration": {
-      "en": "Watch this video: Kisah kemerdekaan Indonesia lebih brutal dari yang Anda bayangkan",
-      "id": "Tonton video ini: Kisah kemerdekaan Indonesia lebih brutal dari yang Anda bayangkan"
+      "en": "Watch this video: Film DOKUMENTASI SEJARAH PERJUANGAN BANGSA INDONESIA TAHUN 1945 -1949",
+      "id": "Tonton video ini: Film DOKUMENTASI SEJARAH PERJUANGAN BANGSA INDONESIA TAHUN 1945 -1949"
+    }
+  },
+  {
+    "id": "war-0wVk4tFKMos",
+    "youtubeId": "0wVk4tFKMos",
+    "category": "war",
+    "era": {
+      "en": "Independence War",
+      "id": "Perjuangan Kemerdekaan"
+    },
+    "title": {
+      "en": "FILM SPESIAL PERJUANGAN KEMERDEKAAN SOEKARNO  FULL MOVIE",
+      "id": "FILM SPESIAL PERJUANGAN KEMERDEKAAN SOEKARNO  FULL MOVIE"
+    },
+    "year": {
+      "en": "Documentary",
+      "id": "Dokumenter"
+    },
+    "synopsis": {
+      "en": "Nama masa kecilnya Kusno. Tersebab sering sakit, sang ayah mengganti nama Kusno dengan Soekarno. Pada umurnya yang ......",
+      "id": "Nama masa kecilnya Kusno. Tersebab sering sakit, sang ayah mengganti nama Kusno dengan Soekarno. Pada umurnya yang ......"
+    },
+    "narration": {
+      "en": "Watch this video: FILM SPESIAL PERJUANGAN KEMERDEKAAN SOEKARNO  FULL MOVIE",
+      "id": "Tonton video ini: FILM SPESIAL PERJUANGAN KEMERDEKAAN SOEKARNO  FULL MOVIE"
     }
   },
   {
@@ -286,56 +286,6 @@ export const cinemaEras: CinemaEra[] = [
     }
   },
   {
-    "id": "culture-_wISzUwrNAk",
-    "youtubeId": "_wISzUwrNAk",
-    "category": "culture",
-    "era": {
-      "en": "Cultural Heritage",
-      "id": "Warisan Budaya & Seni"
-    },
-    "title": {
-      "en": "🌍 DAFTAR WARISAN BUDAYA INDONESIA YANG DIAKUI UNESCO",
-      "id": "🌍 DAFTAR WARISAN BUDAYA INDONESIA YANG DIAKUI UNESCO"
-    },
-    "year": {
-      "en": "Documentary",
-      "id": "Dokumenter"
-    },
-    "synopsis": {
-      "en": "indonesia adalah negara yang kaya akan budaya yang luar biasa. indonesia memiliki banyak budaya dari setiap suku bangsa ......",
-      "id": "indonesia adalah negara yang kaya akan budaya yang luar biasa. indonesia memiliki banyak budaya dari setiap suku bangsa ......"
-    },
-    "narration": {
-      "en": "Watch this video: 🌍 DAFTAR WARISAN BUDAYA INDONESIA YANG DIAKUI UNESCO",
-      "id": "Tonton video ini: 🌍 DAFTAR WARISAN BUDAYA INDONESIA YANG DIAKUI UNESCO"
-    }
-  },
-  {
-    "id": "culture-2q7EfCCaaig",
-    "youtubeId": "2q7EfCCaaig",
-    "category": "culture",
-    "era": {
-      "en": "Cultural Heritage",
-      "id": "Warisan Budaya & Seni"
-    },
-    "title": {
-      "en": "10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama ",
-      "id": "10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama "
-    },
-    "year": {
-      "en": "Documentary",
-      "id": "Dokumenter"
-    },
-    "synopsis": {
-      "en": "10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama Ada Kebanggaan Indonesia Channel ini ......",
-      "id": "10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama Ada Kebanggaan Indonesia Channel ini ......"
-    },
-    "narration": {
-      "en": "Watch this video: 10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama ",
-      "id": "Tonton video ini: 10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama "
-    }
-  },
-  {
     "id": "culture-OyL_-NlIMjY",
     "youtubeId": "OyL_-NlIMjY",
     "category": "culture",
@@ -361,153 +311,78 @@ export const cinemaEras: CinemaEra[] = [
     }
   },
   {
-    "id": "culture-dYGboqChEpU",
-    "youtubeId": "dYGboqChEpU",
+    "id": "culture-Q7F4Rkn9TUg",
+    "youtubeId": "Q7F4Rkn9TUg",
     "category": "culture",
     "era": {
       "en": "Cultural Heritage",
       "id": "Warisan Budaya & Seni"
     },
     "title": {
-      "en": "13 Warisan Budaya INDONESIA dijelaskan 7 menit Diakui UNESCO",
-      "id": "13 Warisan Budaya INDONESIA dijelaskan 7 menit Diakui UNESCO"
+      "en": "7 Warisan Budaya Tak Benda Indonesia yang Telah Diakui UNESCO   KONTAN",
+      "id": "7 Warisan Budaya Tak Benda Indonesia yang Telah Diakui UNESCO   KONTAN"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "13 warisan budaya Indonesia yang sudah diakui UNESCO sebagai Warisan Budaya Dunia! video ini membahas secara lengkap ......",
-      "id": "13 warisan budaya Indonesia yang sudah diakui UNESCO sebagai Warisan Budaya Dunia! video ini membahas secara lengkap ......"
+      "en": "KONTAN - https://www.kontan.co.id/ Terdapat ragam warisan budaya tak benda Indonesia telah berhasil diakui oleh UNESCO ......",
+      "id": "KONTAN - https://www.kontan.co.id/ Terdapat ragam warisan budaya tak benda Indonesia telah berhasil diakui oleh UNESCO ......"
     },
     "narration": {
-      "en": "Watch this video: 13 Warisan Budaya INDONESIA dijelaskan 7 menit Diakui UNESCO",
-      "id": "Tonton video ini: 13 Warisan Budaya INDONESIA dijelaskan 7 menit Diakui UNESCO"
+      "en": "Watch this video: 7 Warisan Budaya Tak Benda Indonesia yang Telah Diakui UNESCO   KONTAN",
+      "id": "Tonton video ini: 7 Warisan Budaya Tak Benda Indonesia yang Telah Diakui UNESCO   KONTAN"
     }
   },
   {
-    "id": "kingdoms-2o7U9KlFRRQ",
-    "youtubeId": "2o7U9KlFRRQ",
-    "category": "kingdoms",
+    "id": "culture-_wISzUwrNAk",
+    "youtubeId": "_wISzUwrNAk",
+    "category": "culture",
     "era": {
-      "en": "Ancient Kingdoms",
-      "id": "Kerajaan Nusantara Kuno"
+      "en": "Cultural Heritage",
+      "id": "Warisan Budaya & Seni"
     },
     "title": {
-      "en": "Understanding the Srivijaya Empire in 47 Minutes: The Largest Maritime",
-      "id": "Understanding the Srivijaya Empire in 47 Minutes: The Largest Maritime"
+      "en": "🌍 DAFTAR WARISAN BUDAYA INDONESIA YANG DIAKUI UNESCO",
+      "id": "🌍 DAFTAR WARISAN BUDAYA INDONESIA YANG DIAKUI UNESCO"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "Why do we rarely hear the great story of the Srivijaya Empire, even though it was once the largest maritime empire in the ......",
-      "id": "Why do we rarely hear the great story of the Srivijaya Empire, even though it was once the largest maritime empire in the ......"
+      "en": "indonesia adalah negara yang kaya akan budaya yang luar biasa. indonesia memiliki banyak budaya dari setiap suku bangsa ......",
+      "id": "indonesia adalah negara yang kaya akan budaya yang luar biasa. indonesia memiliki banyak budaya dari setiap suku bangsa ......"
     },
     "narration": {
-      "en": "Watch this video: Understanding the Srivijaya Empire in 47 Minutes: The Largest Maritime",
-      "id": "Tonton video ini: Understanding the Srivijaya Empire in 47 Minutes: The Largest Maritime"
+      "en": "Watch this video: 🌍 DAFTAR WARISAN BUDAYA INDONESIA YANG DIAKUI UNESCO",
+      "id": "Tonton video ini: 🌍 DAFTAR WARISAN BUDAYA INDONESIA YANG DIAKUI UNESCO"
     }
   },
   {
-    "id": "kingdoms-VKVyuTa00ss",
-    "youtubeId": "VKVyuTa00ss",
-    "category": "kingdoms",
+    "id": "culture-zH6U4BTq3v4",
+    "youtubeId": "zH6U4BTq3v4",
+    "category": "culture",
     "era": {
-      "en": "Ancient Kingdoms",
-      "id": "Kerajaan Nusantara Kuno"
+      "en": "Cultural Heritage",
+      "id": "Warisan Budaya & Seni"
     },
     "title": {
-      "en": "Sriwijaya  Majapahit GAK PERNAH Menguasai Thailand? Begini Penjelasann",
-      "id": "Sriwijaya  Majapahit GAK PERNAH Menguasai Thailand? Begini Penjelasann"
+      "en": "8 Warisan Budaya Indonesia yang Diakui UNESCO  Part 1 #BudayaIndonesia",
+      "id": "8 Warisan Budaya Indonesia yang Diakui UNESCO  Part 1 #BudayaIndonesia"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "Begitulah jadi kenapa gak menguasai : follow Koi on IG : https://www.instagram.com/koiyocabe/ Thanks for watching!...",
-      "id": "Begitulah jadi kenapa gak menguasai : follow Koi on IG : https://www.instagram.com/koiyocabe/ Thanks for watching!..."
+      "en": "BudayaIndonesia #UNESCO #WarisanBudaya #SejarahIndonesia #BudayaNusantara #Indonesia #TradisiIndonesia ......",
+      "id": "BudayaIndonesia #UNESCO #WarisanBudaya #SejarahIndonesia #BudayaNusantara #Indonesia #TradisiIndonesia ......"
     },
     "narration": {
-      "en": "Watch this video: Sriwijaya  Majapahit GAK PERNAH Menguasai Thailand? Begini Penjelasann",
-      "id": "Tonton video ini: Sriwijaya  Majapahit GAK PERNAH Menguasai Thailand? Begini Penjelasann"
-    }
-  },
-  {
-    "id": "kingdoms-2Z9hqVqPY_s",
-    "youtubeId": "2Z9hqVqPY_s",
-    "category": "kingdoms",
-    "era": {
-      "en": "Ancient Kingdoms",
-      "id": "Kerajaan Nusantara Kuno"
-    },
-    "title": {
-      "en": "Sejarah Bangkit Dan Jatuhnya Kerajaan TERBESAR Nusantara  Kerajaan Maj",
-      "id": "Sejarah Bangkit Dan Jatuhnya Kerajaan TERBESAR Nusantara  Kerajaan Maj"
-    },
-    "year": {
-      "en": "Documentary",
-      "id": "Dokumenter"
-    },
-    "synopsis": {
-      "en": "TIMESTAMP 00:00 Intro 01:23 The Beginning 06:54 Early Years 09:27 Second Periode 14:01 Hayam Wuruk  Puncak Kejayaan ......",
-      "id": "TIMESTAMP 00:00 Intro 01:23 The Beginning 06:54 Early Years 09:27 Second Periode 14:01 Hayam Wuruk  Puncak Kejayaan ......"
-    },
-    "narration": {
-      "en": "Watch this video: Sejarah Bangkit Dan Jatuhnya Kerajaan TERBESAR Nusantara  Kerajaan Maj",
-      "id": "Tonton video ini: Sejarah Bangkit Dan Jatuhnya Kerajaan TERBESAR Nusantara  Kerajaan Maj"
-    }
-  },
-  {
-    "id": "kingdoms-9_K6_gOnXj8",
-    "youtubeId": "9_K6_gOnXj8",
-    "category": "kingdoms",
-    "era": {
-      "en": "Ancient Kingdoms",
-      "id": "Kerajaan Nusantara Kuno"
-    },
-    "title": {
-      "en": "Kerajaan ini berkuasa hampir 1000 tahun di Indonesia? Sejarah Nusantar",
-      "id": "Kerajaan ini berkuasa hampir 1000 tahun di Indonesia? Sejarah Nusantar"
-    },
-    "year": {
-      "en": "Documentary",
-      "id": "Dokumenter"
-    },
-    "synopsis": {
-      "en": "Buat nonton video aku yg lain check Playlist yaa, udah aku kategoriin mulai dari Mitologi per negara, Sejarah, Legenda, dll....",
-      "id": "Buat nonton video aku yg lain check Playlist yaa, udah aku kategoriin mulai dari Mitologi per negara, Sejarah, Legenda, dll...."
-    },
-    "narration": {
-      "en": "Watch this video: Kerajaan ini berkuasa hampir 1000 tahun di Indonesia? Sejarah Nusantar",
-      "id": "Tonton video ini: Kerajaan ini berkuasa hampir 1000 tahun di Indonesia? Sejarah Nusantar"
-    }
-  },
-  {
-    "id": "kingdoms-n4zGw2OewIk",
-    "youtubeId": "n4zGw2OewIk",
-    "category": "kingdoms",
-    "era": {
-      "en": "Ancient Kingdoms",
-      "id": "Kerajaan Nusantara Kuno"
-    },
-    "title": {
-      "en": "Kerajaan Majapahit - Sebuah Kemaharajaan Air - Extra History - #1",
-      "id": "Kerajaan Majapahit - Sebuah Kemaharajaan Air - Extra History - #1"
-    },
-    "year": {
-      "en": "Documentary",
-      "id": "Dokumenter"
-    },
-    "synopsis": {
-      "en": "Pada serial kali ini, kami akan mengarungi sejarah dari sebuah kerajaan yang umurnya singkat namun berhasil menyatukan ......",
-      "id": "Pada serial kali ini, kami akan mengarungi sejarah dari sebuah kerajaan yang umurnya singkat namun berhasil menyatukan ......"
-    },
-    "narration": {
-      "en": "Watch this video: Kerajaan Majapahit - Sebuah Kemaharajaan Air - Extra History - #1",
-      "id": "Tonton video ini: Kerajaan Majapahit - Sebuah Kemaharajaan Air - Extra History - #1"
+      "en": "Watch this video: 8 Warisan Budaya Indonesia yang Diakui UNESCO  Part 1 #BudayaIndonesia",
+      "id": "Tonton video ini: 8 Warisan Budaya Indonesia yang Diakui UNESCO  Part 1 #BudayaIndonesia"
     }
   }
 ];
