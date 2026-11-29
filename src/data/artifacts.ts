@@ -450,7 +450,7 @@ export const artifacts: Artifact[] = [
       "id": "Abad ke-10"
     },
     "description": {
-      "en": "Prambanan (Indonesian: Candi Prambanan, Javanese: Rara Jonggrang, Hanacaraka: ꦫꦫꦗꦺꦴꦁꦒꦿꦁ) is a 9th-century Hindu temple compound in the Special Region of Yogyakarta, in southern Java, Indonesia, dedicated to the Trimūrti, the expression of God as the Creator (Brahma), the Preserver (Vishnu), and the Destroyer (Shiva). The temple compound is located approximately 17 kilometres (11 mi) northeast of Yogyakarta on the boundary between Central Java and Yogyakarta provinces. The temple compound, a UNESCO World Heritage Site, is the largest Hindu temple site in Indonesia and the second-largest in Southeast Asia after Angkor Wat. It is characterized by its tall pointed architecture, typical of Hindu architecture, and by the towering 47-metre-high (154 ft) central building inside a large complex of individual temples.",
+      "en": "Prambanan (Indonesian: Candi Prambanan, Javanese: Rara Jonggrang, Hanacaraka: ꦫꦫꦗꦺꦴꦁꦒꦿꦁ) is a 9th-century Hindu temple compound in the Special Region of Yogyakarta, in southern Java, Indonesia, dedicated to the Trimūrti, the expression of God as the Creator (Brahma), the Preserver (Vishnu), and the Destroyer (Shiva). The temple compound is located approximately 17 kilometres (11 mi) northeast of Yogyakarta on the boundary between Central Java and Yogyakarta provinces. The temple compound, a UNESCO World Heritage Site, is the largest Hindu temple site in Indonesia and the second-largest in Southeast Asia after Angkor Wat. It is characterized by its tall-pointed architecture, typical of Hindu architecture, and by the towering 47-metre-high (154 ft) central building inside a large complex of individual temples.",
       "id": "Candi Prambanan (bahasa Jawa: ꦕꦟ꧀ꦝꦶꦥꦿꦩ꧀ꦧꦤꦤ꧀, translit. Caṇḍi Prambanan) adalah bangunan candi bercorak agama Hindu terbesar di Indonesia yang dibangun pada abad ke-9 Masehi. Candi yang juga disebut sebagai Rara Jonggrang ini dipersembahkan untuk Trimurti, tiga dewa utama Hindu yaitu dewa Brahma sebagai dewa pencipta, dewa Wisnu sebagai dewa pemelihara, dan dewa Siwa sebagai dewa pemusnah. Berdasarkan prasasti Siwagrha nama asli kompleks candi ini adalah Siwagrha (bahasa Sanskerta yang bermakna 'Rumah Siwa'), dan memang di garbagriha (ruang utama) candi ini bersemayam arca Siwa Mahadewa setinggi tiga meter, karena aliran Syaiwa mengutamakan pemujaan dewa Siwa di candi ini."
     }
   },
@@ -554,7 +554,7 @@ export const artifacts: Artifact[] = [
       "id": "Abad ke-17"
     },
     "description": {
-      "en": "Sultan Hasanuddin (Sultan Hasanuddin Tumenanga Ri Balla Pangkana; 12 January 1631 – 12 June 1670) was the 16th Ruler of The Sultanate of Gowa as Sombaya Ri Gowa XVI from 1653 to 1669. He was proclaimed as Indonesian National Hero on 6 November 1973. The Dutch called Sultan Hasanuddin \"the Rooster of the East\" as he was described as aggressive in battle. ",
+      "en": "Sultan Hasanuddin (Sultan Hasanuddin Tumenanga Ri Balla Pangkana; 12 January 1631 – 12 June 1670) was the 16th Ruler of The Sultanate of Gowa as Sombaya Ri Gowa XVI from 1653 to 1669. He was proclaimed as Indonesian National Hero on 6 November 1973. The Dutch called Sultan Hasanuddin \"the Rooster of the East\" as he was described as aggressive in battle.",
       "id": "Sultan Hasanuddin (Dijuluki Ayam Jantan dari Timur oleh Belanda) (12 Januari 1631 – 12 Juni 1670) adalah Sultan Gowa ke-16 dan pahlawan nasional Indonesia yang terlahir dengan nama Muhammad Bakir I Mallombasi Daeng Mattawang Karaeng Bonto Mangape. Setelah menaiki takhta, ia diberi gelar Sultan Hasanuddin, setelah meninggal ia digelar Tumenanga Ri Balla Pangkana. Karena keberaniannya, ia dijuluki De Haantjes van Het Osten oleh Belanda yang artinya Ayam Jantan dari Timur. Ia dimakamkan di Katangka, Kabupaten Gowa."
     }
   },
@@ -711,7 +711,7 @@ export const artifacts: Artifact[] = [
     },
     "description": {
       "en": "Sutomo (3 October 1920 – 7 October 1981), also known as Bung Tomo (meaning Comrade or Brother Tomo), was an Indonesian revolutionary and military leader best known for his role in the Indonesian National Revolution against Dutch colonial rule. He played a central role in the Battle of Surabaya, which was fought between British and Indonesian forces from October to November 1945.",
-      "id": "Sutomo (3 Oktober 1920 – 7 Oktober 1981) atau juga dikenal sebagai Bung Tomo adalah seorang tokoh pemimpin revolusioner dan militer Indonesia yang terkenal karena perannya dalam Revolusi Nasional Indonesia melawan pemerintahan kolonial Belanda. Dia memainkan peran sentral dalam Pertempuran Surabaya, yang terjadi antara pasukan Britania Raya dan Indonesia dari bulan Oktober hingga November 1945."
+      "id": "Sutomo (3 Oktober 1920 – 7 Oktober 1981) atau juga dikenal sebagai Bung Tomo adalah seorang tokoh pemimpin revolusioner dan militer Indonesia yang terkenal karena perannya dalam Revolusi Nasional Indonesia melawan pemerintahan kolonial Belanda. Dia memainkan peran sentral dalam Pertempuran Surabaya, yang terjadi antara pasukan Britania Raya dan Indonesia dari bulan Oktober hingga November 1945. "
     }
   },
   {
@@ -840,7 +840,7 @@ export const artifacts: Artifact[] = [
       "id": "Klasik & Modern"
     },
     "description": {
-      "en": "While Wayang is a way of telling stories, it is also an important part of Indonesian culture, then and now. Many believe that preserving this type of theater is important in order to maintain the heritage of the culture. This way of storytelling helps to convey stories of cultural and moral significance. Every performance is an intricate web of symbols and allegories, where the audience can also be morally and spiritually enriched as well as be entertained.",
+      "en": "Wayang (Javanese: ꦮꦪꦁ, romanized: wayang) is a traditional form of puppet theatre play originating from the Indonesian island of Java. Wayang refers to the entire dramatic show. Sometimes the leather puppet itself is referred to as wayang. Performances of wayang puppet theatre are accompanied by a gamelan orchestra in Java, and by gender wayang in Bali.",
       "id": "Wayang (berasal dari bahasa Jawa: ꦮꦪꦁ, translit. wayang, har. 'bayangan') adalah seni pertunjukan tradisional asli Indonesia yang berasal dari Suku Jawa dan berkembang pesat di Pulau Jawa hingga menyebar luas ke berbagai wilayah di Nusantara. UNESCO, lembaga yang membawahi kebudayaan dari PBB, pada 7 November 2003 menetapkan wayang sebagai pertunjukan boneka bayangan tersohor dari Indonesia, sebuah Warisan Maha-karya Dunia yang Tak Ternilai dalam Seni Bertutur (bahasa Inggris: Masterpiece of Oral and Intangible Heritage of Humanity)."
     }
   },
