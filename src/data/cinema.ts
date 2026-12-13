@@ -61,6 +61,31 @@ export const cinemaEras: CinemaEra[] = [
     }
   },
   {
+    "id": "general-u1fOuP-6S5Q",
+    "youtubeId": "u1fOuP-6S5Q",
+    "category": "general",
+    "era": {
+      "en": "General Documentaries",
+      "id": "Dokumenter Sejarah"
+    },
+    "title": {
+      "en": "TANAH MOYANGKU full movie",
+      "id": "TANAH MOYANGKU full movie"
+    },
+    "year": {
+      "en": "Documentary",
+      "id": "Dokumenter"
+    },
+    "synopsis": {
+      "en": "Sektor agraria adalah salah satu sektor yang sering memicu konflik di Indonesia. Konsorsium Pembaruan Agraria KPA mencatat ......",
+      "id": "Sektor agraria adalah salah satu sektor yang sering memicu konflik di Indonesia. Konsorsium Pembaruan Agraria KPA mencatat ......"
+    },
+    "narration": {
+      "en": "Watch this video: TANAH MOYANGKU full movie",
+      "id": "Tonton video ini: TANAH MOYANGKU full movie"
+    }
+  },
+  {
     "id": "general-glH8dvLi0ks",
     "youtubeId": "glH8dvLi0ks",
     "category": "general",
@@ -111,78 +136,28 @@ export const cinemaEras: CinemaEra[] = [
     }
   },
   {
-    "id": "general-PA7gFnYfBqo",
-    "youtubeId": "PA7gFnYfBqo",
-    "category": "general",
-    "era": {
-      "en": "General Documentaries",
-      "id": "Dokumenter Sejarah"
-    },
-    "title": {
-      "en": "HISTORY OF INDONESIA in 12 Minutes",
-      "id": "HISTORY OF INDONESIA in 12 Minutes"
-    },
-    "year": {
-      "en": "Documentary",
-      "id": "Dokumenter"
-    },
-    "synopsis": {
-      "en": "HISTORY OF INDONESIA in 12 Minutes The proclamation of an independent republic was not quite so simple though and ......",
-      "id": "HISTORY OF INDONESIA in 12 Minutes The proclamation of an independent republic was not quite so simple though and ......"
-    },
-    "narration": {
-      "en": "Watch this video: HISTORY OF INDONESIA in 12 Minutes",
-      "id": "Tonton video ini: HISTORY OF INDONESIA in 12 Minutes"
-    }
-  },
-  {
-    "id": "war-zx46Vy3KTLs",
-    "youtubeId": "zx46Vy3KTLs",
+    "id": "war-4ftKN4Uh6Hc",
+    "youtubeId": "4ftKN4Uh6Hc",
     "category": "war",
     "era": {
       "en": "Independence War",
       "id": "Perjuangan Kemerdekaan"
     },
     "title": {
-      "en": "Film Asli Kemerdekaan Indonesia Dokumenter Perang 1945",
-      "id": "Film Asli Kemerdekaan Indonesia Dokumenter Perang 1945"
+      "en": "The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda",
+      "id": "The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "...",
-      "id": "..."
+      "en": "AgresiMiliterBelanda #Peristiwa #Matahatipemuda The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda Dalam catatan ......",
+      "id": "AgresiMiliterBelanda #Peristiwa #Matahatipemuda The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda Dalam catatan ......"
     },
     "narration": {
-      "en": "Watch this video: Film Asli Kemerdekaan Indonesia Dokumenter Perang 1945",
-      "id": "Tonton video ini: Film Asli Kemerdekaan Indonesia Dokumenter Perang 1945"
-    }
-  },
-  {
-    "id": "war-cXSYY1msmLs",
-    "youtubeId": "cXSYY1msmLs",
-    "category": "war",
-    "era": {
-      "en": "Independence War",
-      "id": "Perjuangan Kemerdekaan"
-    },
-    "title": {
-      "en": "🎦 Kisah nyata Full movie Special kemerdekaan indonesia perjuangan ang",
-      "id": "🎦 Kisah nyata Full movie Special kemerdekaan indonesia perjuangan ang"
-    },
-    "year": {
-      "en": "Documentary",
-      "id": "Dokumenter"
-    },
-    "synopsis": {
-      "en": "JUDUL FILM SETELAH INTRO.!! - For business : Faizzura15gmail.com....",
-      "id": "JUDUL FILM SETELAH INTRO.!! - For business : Faizzura15gmail.com...."
-    },
-    "narration": {
-      "en": "Watch this video: 🎦 Kisah nyata Full movie Special kemerdekaan indonesia perjuangan ang",
-      "id": "Tonton video ini: 🎦 Kisah nyata Full movie Special kemerdekaan indonesia perjuangan ang"
+      "en": "Watch this video: The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda",
+      "id": "Tonton video ini: The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda"
     }
   },
   {
@@ -211,28 +186,28 @@ export const cinemaEras: CinemaEra[] = [
     }
   },
   {
-    "id": "war-4ftKN4Uh6Hc",
-    "youtubeId": "4ftKN4Uh6Hc",
+    "id": "war-oeF6TpZFemY",
+    "youtubeId": "oeF6TpZFemY",
     "category": "war",
     "era": {
       "en": "Independence War",
       "id": "Perjuangan Kemerdekaan"
     },
     "title": {
-      "en": "The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda",
-      "id": "The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda"
+      "en": "Perjuangan Kemerdekaan Indonesia",
+      "id": "Perjuangan Kemerdekaan Indonesia"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "AgresiMiliterBelanda #Peristiwa #Matahatipemuda The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda Dalam catatan ......",
-      "id": "AgresiMiliterBelanda #Peristiwa #Matahatipemuda The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda Dalam catatan ......"
+      "en": "Ilustrasi Perjuangan Kemerdekaan Indonesia dari zaman penjajahan Belanda akhir, zaman penjajahan Jepang, Proklamasi ......",
+      "id": "Ilustrasi Perjuangan Kemerdekaan Indonesia dari zaman penjajahan Belanda akhir, zaman penjajahan Jepang, Proklamasi ......"
     },
     "narration": {
-      "en": "Watch this video: The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda",
-      "id": "Tonton video ini: The Battle Of Yogyakarta  Kisah Dibalik Agresi Militer Belanda"
+      "en": "Watch this video: Perjuangan Kemerdekaan Indonesia",
+      "id": "Tonton video ini: Perjuangan Kemerdekaan Indonesia"
     }
   },
   {
@@ -261,6 +236,31 @@ export const cinemaEras: CinemaEra[] = [
     }
   },
   {
+    "id": "war-jxxFYZZjra0",
+    "youtubeId": "jxxFYZZjra0",
+    "category": "war",
+    "era": {
+      "en": "Independence War",
+      "id": "Perjuangan Kemerdekaan"
+    },
+    "title": {
+      "en": "Pahlawan Nasional berbicara bahasa Belanda tentang Hindia Belanda dan ",
+      "id": "Pahlawan Nasional berbicara bahasa Belanda tentang Hindia Belanda dan "
+    },
+    "year": {
+      "en": "Documentary",
+      "id": "Dokumenter"
+    },
+    "synopsis": {
+      "en": "TONTON BAGIAN 2 DI SINI: https://youtu.be/yHaqnRL5MLM\n\nBab:\n0:00 Pendahuluan\n5:25 Marius Marsman, direktur Perkebunan Kali ......",
+      "id": "TONTON BAGIAN 2 DI SINI: https://youtu.be/yHaqnRL5MLM\n\nBab:\n0:00 Pendahuluan\n5:25 Marius Marsman, direktur Perkebunan Kali ......"
+    },
+    "narration": {
+      "en": "Watch this video: Pahlawan Nasional berbicara bahasa Belanda tentang Hindia Belanda dan ",
+      "id": "Tonton video ini: Pahlawan Nasional berbicara bahasa Belanda tentang Hindia Belanda dan "
+    }
+  },
+  {
     "id": "culture-_wISzUwrNAk",
     "youtubeId": "_wISzUwrNAk",
     "category": "culture",
@@ -286,78 +286,28 @@ export const cinemaEras: CinemaEra[] = [
     }
   },
   {
-    "id": "culture-DJ86fWl9mbM",
-    "youtubeId": "DJ86fWl9mbM",
+    "id": "culture-2q7EfCCaaig",
+    "youtubeId": "2q7EfCCaaig",
     "category": "culture",
     "era": {
       "en": "Cultural Heritage",
       "id": "Warisan Budaya & Seni"
     },
     "title": {
-      "en": "Batik: A Historical Speak-Out: Indonesias Cultural Heritage Recognized",
-      "id": "Batik: A Historical Speak-Out: Indonesias Cultural Heritage Recognized"
+      "en": "10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama ",
+      "id": "10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama "
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "Indonesian batik is more than just patterned fabric — it is a visual language that conveys history, prayer, and identity ......",
-      "id": "Indonesian batik is more than just patterned fabric — it is a visual language that conveys history, prayer, and identity ......"
+      "en": "10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama Ada Kebanggaan Indonesia Channel ini ......",
+      "id": "10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama Ada Kebanggaan Indonesia Channel ini ......"
     },
     "narration": {
-      "en": "Watch this video: Batik: A Historical Speak-Out: Indonesias Cultural Heritage Recognized",
-      "id": "Tonton video ini: Batik: A Historical Speak-Out: Indonesias Cultural Heritage Recognized"
-    }
-  },
-  {
-    "id": "culture-OyL_-NlIMjY",
-    "youtubeId": "OyL_-NlIMjY",
-    "category": "culture",
-    "era": {
-      "en": "Cultural Heritage",
-      "id": "Warisan Budaya & Seni"
-    },
-    "title": {
-      "en": "HUT ke-81 RI, Apa Saja 5 Warisan Budaya Indonesia yang Diakui oleh UNE",
-      "id": "HUT ke-81 RI, Apa Saja 5 Warisan Budaya Indonesia yang Diakui oleh UNE"
-    },
-    "year": {
-      "en": "Documentary",
-      "id": "Dokumenter"
-    },
-    "synopsis": {
-      "en": "Download aplikasi berita TribunX di Play Store atau App Store untuk dapatkan pengalaman baru TRIBUN-VIDEO....",
-      "id": "Download aplikasi berita TribunX di Play Store atau App Store untuk dapatkan pengalaman baru TRIBUN-VIDEO...."
-    },
-    "narration": {
-      "en": "Watch this video: HUT ke-81 RI, Apa Saja 5 Warisan Budaya Indonesia yang Diakui oleh UNE",
-      "id": "Tonton video ini: HUT ke-81 RI, Apa Saja 5 Warisan Budaya Indonesia yang Diakui oleh UNE"
-    }
-  },
-  {
-    "id": "culture-s94JDFvxSsQ",
-    "youtubeId": "s94JDFvxSsQ",
-    "category": "culture",
-    "era": {
-      "en": "Cultural Heritage",
-      "id": "Warisan Budaya & Seni"
-    },
-    "title": {
-      "en": "History of Batik as Indonesian Cultural Heritage",
-      "id": "History of Batik as Indonesian Cultural Heritage"
-    },
-    "year": {
-      "en": "Documentary",
-      "id": "Dokumenter"
-    },
-    "synopsis": {
-      "en": "The following is a video about batik in the History of Batik as Indonesian Cultural Heritage section or The History Of ......",
-      "id": "The following is a video about batik in the History of Batik as Indonesian Cultural Heritage section or The History Of ......"
-    },
-    "narration": {
-      "en": "Watch this video: History of Batik as Indonesian Cultural Heritage",
-      "id": "Tonton video ini: History of Batik as Indonesian Cultural Heritage"
+      "en": "Watch this video: 10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama ",
+      "id": "Tonton video ini: 10 Situs Warisan Dunia UNESCO Paling Menakjubkan  Diperingkat Pertama "
     }
   },
   {
@@ -386,128 +336,178 @@ export const cinemaEras: CinemaEra[] = [
     }
   },
   {
-    "id": "kingdoms-2Z9hqVqPY_s",
-    "youtubeId": "2Z9hqVqPY_s",
-    "category": "kingdoms",
+    "id": "culture-DJ86fWl9mbM",
+    "youtubeId": "DJ86fWl9mbM",
+    "category": "culture",
     "era": {
-      "en": "Ancient Kingdoms",
-      "id": "Kerajaan Nusantara Kuno"
+      "en": "Cultural Heritage",
+      "id": "Warisan Budaya & Seni"
     },
     "title": {
-      "en": "Sejarah Bangkit Dan Jatuhnya Kerajaan TERBESAR Nusantara  Kerajaan Maj",
-      "id": "Sejarah Bangkit Dan Jatuhnya Kerajaan TERBESAR Nusantara  Kerajaan Maj"
+      "en": "Batik: A Historical Speak-Out: Indonesias Cultural Heritage Recognized",
+      "id": "Batik: A Historical Speak-Out: Indonesias Cultural Heritage Recognized"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "TIMESTAMP 00:00 Intro 01:23 The Beginning 06:54 Early Years 09:27 Second Periode 14:01 Hayam Wuruk  Puncak Kejayaan ......",
-      "id": "TIMESTAMP 00:00 Intro 01:23 The Beginning 06:54 Early Years 09:27 Second Periode 14:01 Hayam Wuruk  Puncak Kejayaan ......"
+      "en": "Indonesian batik is more than just patterned fabric — it is a visual language that conveys history, prayer, and identity ......",
+      "id": "Indonesian batik is more than just patterned fabric — it is a visual language that conveys history, prayer, and identity ......"
     },
     "narration": {
-      "en": "Watch this video: Sejarah Bangkit Dan Jatuhnya Kerajaan TERBESAR Nusantara  Kerajaan Maj",
-      "id": "Tonton video ini: Sejarah Bangkit Dan Jatuhnya Kerajaan TERBESAR Nusantara  Kerajaan Maj"
+      "en": "Watch this video: Batik: A Historical Speak-Out: Indonesias Cultural Heritage Recognized",
+      "id": "Tonton video ini: Batik: A Historical Speak-Out: Indonesias Cultural Heritage Recognized"
     }
   },
   {
-    "id": "kingdoms-SFiwETBVP1c",
-    "youtubeId": "SFiwETBVP1c",
-    "category": "kingdoms",
+    "id": "culture-QvqcsJeUgB0",
+    "youtubeId": "QvqcsJeUgB0",
+    "category": "culture",
     "era": {
-      "en": "Ancient Kingdoms",
-      "id": "Kerajaan Nusantara Kuno"
+      "en": "Cultural Heritage",
+      "id": "Warisan Budaya & Seni"
     },
     "title": {
-      "en": "Sejarah Kerajaan Majapahit  Sejarah SMA",
-      "id": "Sejarah Kerajaan Majapahit  Sejarah SMA"
+      "en": "Mengenal Situs Warisan Dunia UNESCO dari Indonesia",
+      "id": "Mengenal Situs Warisan Dunia UNESCO dari Indonesia"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "Kerajaan Majapahit adalah kerajaan terbesar dan paling sukses yang pernah menyatukan hampir seluruh nusantara. Kejayaan ......",
-      "id": "Kerajaan Majapahit adalah kerajaan terbesar dan paling sukses yang pernah menyatukan hampir seluruh nusantara. Kejayaan ......"
+      "en": "Hai teman kece, mungkin pernah denger yah tentang situs UNESCO? Biasanya situs ini menjadi kebanggaan setiap negara ......",
+      "id": "Hai teman kece, mungkin pernah denger yah tentang situs UNESCO? Biasanya situs ini menjadi kebanggaan setiap negara ......"
     },
     "narration": {
-      "en": "Watch this video: Sejarah Kerajaan Majapahit  Sejarah SMA",
-      "id": "Tonton video ini: Sejarah Kerajaan Majapahit  Sejarah SMA"
+      "en": "Watch this video: Mengenal Situs Warisan Dunia UNESCO dari Indonesia",
+      "id": "Tonton video ini: Mengenal Situs Warisan Dunia UNESCO dari Indonesia"
     }
   },
   {
-    "id": "kingdoms-9_K6_gOnXj8",
-    "youtubeId": "9_K6_gOnXj8",
+    "id": "kingdoms-FfUZVmS2NYQ",
+    "youtubeId": "FfUZVmS2NYQ",
     "category": "kingdoms",
     "era": {
       "en": "Ancient Kingdoms",
       "id": "Kerajaan Nusantara Kuno"
     },
     "title": {
-      "en": "Kerajaan ini berkuasa hampir 1000 tahun di Indonesia? Sejarah Nusantar",
-      "id": "Kerajaan ini berkuasa hampir 1000 tahun di Indonesia? Sejarah Nusantar"
+      "en": "APAKAH KERAJAAN MAJAPAHIT LEBIH HEBAT DARI SRIWIJAYA? INI PERBANDINGAN",
+      "id": "APAKAH KERAJAAN MAJAPAHIT LEBIH HEBAT DARI SRIWIJAYA? INI PERBANDINGAN"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "Buat nonton video aku yg lain check Playlist yaa, udah aku kategoriin mulai dari Mitologi per negara, Sejarah, Legenda, dll....",
-      "id": "Buat nonton video aku yg lain check Playlist yaa, udah aku kategoriin mulai dari Mitologi per negara, Sejarah, Legenda, dll...."
+      "en": "Kerajaan Majapahit dan Sriwijaya merupakan dua kekuatan besar yang pernah menguasai wilayah Nusantara, namun keduanya ......",
+      "id": "Kerajaan Majapahit dan Sriwijaya merupakan dua kekuatan besar yang pernah menguasai wilayah Nusantara, namun keduanya ......"
     },
     "narration": {
-      "en": "Watch this video: Kerajaan ini berkuasa hampir 1000 tahun di Indonesia? Sejarah Nusantar",
-      "id": "Tonton video ini: Kerajaan ini berkuasa hampir 1000 tahun di Indonesia? Sejarah Nusantar"
+      "en": "Watch this video: APAKAH KERAJAAN MAJAPAHIT LEBIH HEBAT DARI SRIWIJAYA? INI PERBANDINGAN",
+      "id": "Tonton video ini: APAKAH KERAJAAN MAJAPAHIT LEBIH HEBAT DARI SRIWIJAYA? INI PERBANDINGAN"
     }
   },
   {
-    "id": "kingdoms-n4zGw2OewIk",
-    "youtubeId": "n4zGw2OewIk",
+    "id": "kingdoms-WtSbGsN_wkI",
+    "youtubeId": "WtSbGsN_wkI",
     "category": "kingdoms",
     "era": {
       "en": "Ancient Kingdoms",
       "id": "Kerajaan Nusantara Kuno"
     },
     "title": {
-      "en": "Kerajaan Majapahit - Sebuah Kemaharajaan Air - Extra History - #1",
-      "id": "Kerajaan Majapahit - Sebuah Kemaharajaan Air - Extra History - #1"
+      "en": "Sriwijaya vs. Majapahit: Which Kingdom Was the Strongest in Archipelag",
+      "id": "Sriwijaya vs. Majapahit: Which Kingdom Was the Strongest in Archipelag"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "Pada serial kali ini, kami akan mengarungi sejarah dari sebuah kerajaan yang umurnya singkat namun berhasil menyatukan ......",
-      "id": "Pada serial kali ini, kami akan mengarungi sejarah dari sebuah kerajaan yang umurnya singkat namun berhasil menyatukan ......"
+      "en": "**YOUTUBE DESCRIPTION**\n\n**SRIWIJAYA VS. MAJAPAHIT: WHICH IS THE STRONGEST KINGDOM IN THE HISTORY OF THE ARCHIPELAGO?**\n\nTwo ......",
+      "id": "**YOUTUBE DESCRIPTION**\n\n**SRIWIJAYA VS. MAJAPAHIT: WHICH IS THE STRONGEST KINGDOM IN THE HISTORY OF THE ARCHIPELAGO?**\n\nTwo ......"
     },
     "narration": {
-      "en": "Watch this video: Kerajaan Majapahit - Sebuah Kemaharajaan Air - Extra History - #1",
-      "id": "Tonton video ini: Kerajaan Majapahit - Sebuah Kemaharajaan Air - Extra History - #1"
+      "en": "Watch this video: Sriwijaya vs. Majapahit: Which Kingdom Was the Strongest in Archipelag",
+      "id": "Tonton video ini: Sriwijaya vs. Majapahit: Which Kingdom Was the Strongest in Archipelag"
     }
   },
   {
-    "id": "kingdoms-9Dn7axmipyM",
-    "youtubeId": "9Dn7axmipyM",
+    "id": "kingdoms-AFQ4P__RHZA",
+    "youtubeId": "AFQ4P__RHZA",
     "category": "kingdoms",
     "era": {
       "en": "Ancient Kingdoms",
       "id": "Kerajaan Nusantara Kuno"
     },
     "title": {
-      "en": "SEJARAH BERDIRINYA KERAJAAN MAJAPAHIT mliwisireng",
-      "id": "SEJARAH BERDIRINYA KERAJAAN MAJAPAHIT mliwisireng"
+      "en": "Seluruh Sejarah Kerajaan Sriwijaya dalam 13 Menit",
+      "id": "Seluruh Sejarah Kerajaan Sriwijaya dalam 13 Menit"
     },
     "year": {
       "en": "Documentary",
       "id": "Dokumenter"
     },
     "synopsis": {
-      "en": "SEJARAH BERDIRINYA KERAJAAN MAJAPAHIT mliwis ireng Penelusuran terhadap lahirnya kerajaan Majapahit tidak ......",
-      "id": "SEJARAH BERDIRINYA KERAJAAN MAJAPAHIT mliwis ireng Penelusuran terhadap lahirnya kerajaan Majapahit tidak ......"
+      "en": "Seluruh sejarah kerajaan Sriwijaya dalam 10 menit: dari berdirinya hingga keruntuhan dan warisan yang masih hidup hingga ......",
+      "id": "Seluruh sejarah kerajaan Sriwijaya dalam 10 menit: dari berdirinya hingga keruntuhan dan warisan yang masih hidup hingga ......"
     },
     "narration": {
-      "en": "Watch this video: SEJARAH BERDIRINYA KERAJAAN MAJAPAHIT mliwisireng",
-      "id": "Tonton video ini: SEJARAH BERDIRINYA KERAJAAN MAJAPAHIT mliwisireng"
+      "en": "Watch this video: Seluruh Sejarah Kerajaan Sriwijaya dalam 13 Menit",
+      "id": "Tonton video ini: Seluruh Sejarah Kerajaan Sriwijaya dalam 13 Menit"
+    }
+  },
+  {
+    "id": "kingdoms-fG4fMXxEnNo",
+    "youtubeId": "fG4fMXxEnNo",
+    "category": "kingdoms",
+    "era": {
+      "en": "Ancient Kingdoms",
+      "id": "Kerajaan Nusantara Kuno"
+    },
+    "title": {
+      "en": "Sejarah Kerajaan Nusantara Funan, Srivijaya, Majapahit  Melaka Sebelum",
+      "id": "Sejarah Kerajaan Nusantara Funan, Srivijaya, Majapahit  Melaka Sebelum"
+    },
+    "year": {
+      "en": "Documentary",
+      "id": "Dokumenter"
+    },
+    "synopsis": {
+      "en": "JOIN GROUP TELEGRAM KAMI :- https://t.me/perisikbawahbayu Pernahkah anda terfikir bagaimana rupa Nusantara sebelum ......",
+      "id": "JOIN GROUP TELEGRAM KAMI :- https://t.me/perisikbawahbayu Pernahkah anda terfikir bagaimana rupa Nusantara sebelum ......"
+    },
+    "narration": {
+      "en": "Watch this video: Sejarah Kerajaan Nusantara Funan, Srivijaya, Majapahit  Melaka Sebelum",
+      "id": "Tonton video ini: Sejarah Kerajaan Nusantara Funan, Srivijaya, Majapahit  Melaka Sebelum"
+    }
+  },
+  {
+    "id": "kingdoms-kqWx_aBrUR8",
+    "youtubeId": "kqWx_aBrUR8",
+    "category": "kingdoms",
+    "era": {
+      "en": "Ancient Kingdoms",
+      "id": "Kerajaan Nusantara Kuno"
+    },
+    "title": {
+      "en": "Hubungan Majapahit  Sriwijaya: Musuh atau Sekutu?",
+      "id": "Hubungan Majapahit  Sriwijaya: Musuh atau Sekutu?"
+    },
+    "year": {
+      "en": "Documentary",
+      "id": "Dokumenter"
+    },
+    "synopsis": {
+      "en": "Misteri Kerajaan Sriwijaya: Imperium Maritim yang Hilang! - https://youtu.be/cDu4Y17dlio 2. Sejarah Kerajaan Majapahit: Dari ......",
+      "id": "Misteri Kerajaan Sriwijaya: Imperium Maritim yang Hilang! - https://youtu.be/cDu4Y17dlio 2. Sejarah Kerajaan Majapahit: Dari ......"
+    },
+    "narration": {
+      "en": "Watch this video: Hubungan Majapahit  Sriwijaya: Musuh atau Sekutu?",
+      "id": "Tonton video ini: Hubungan Majapahit  Sriwijaya: Musuh atau Sekutu?"
     }
   }
 ];

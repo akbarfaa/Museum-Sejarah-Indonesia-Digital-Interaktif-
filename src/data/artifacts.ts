@@ -373,7 +373,7 @@ export const artifacts: Artifact[] = [
     },
     "description": {
       "en": "The Kedukan Bukit inscription (Indonesian: Prasasti Kedukan Bukit) is an inscription discovered by the Dutchman C.J. Batenburg on 29 November 1920 at Kedukan Bukit, South Sumatra, Dutch East Indies (now Indonesia), on the banks of Tatang River, a tributary of Musi River. It is the oldest surviving specimen of the Malay language, in a form known as Old Malay. It is a small stone of 45 cm × 80 cm (18 in × 31 in).",
-      "id": "Prasasti Kedukan Bukit ditemukan oleh C.J. Batenburg pada tanggal 29 November 1920 di Kampung Kedukan Bukit, Kelurahan 35 Ilir, Kecamatan Ilir Barat II, Palembang, Sumatera Selatan, di tepi Sungai Tatang yang mengalir ke Sungai Musi. Prasasti ini berbentuk batu kecil berukuran 45 × 80 cm, ditulis dalam aksara Pallawa, menggunakan bahasa Sansekerta/Sanskrit, Prasasti ini sekarang disimpan di Museum Nasional Indonesia dengan nomor D.146."
+      "id": "Prasasti Kedukan Bukit ditemukan oleh C.J. Batenburg pada tanggal 29 November 1920 di Kampung Kedukan Bukit, Kelurahan 35 Ilir, Kecamatan Ilir Barat II, Palembang, Sumatera Selatan, di tepi Sungai Tatang yang mengalir ke Sungai Musi. Prasasti ini berbentuk batu kecil berukuran 45 × 80 cm, ditulis dalam aksara Pallawa, menggunakan Bahasa Melayu Kuno Prasasti ini sekarang disimpan di Museum Nasional Indonesia dengan nomor D.146."
     }
   },
   {
@@ -554,7 +554,7 @@ export const artifacts: Artifact[] = [
       "id": "Abad ke-17"
     },
     "description": {
-      "en": "Sultan Hasanuddin (Sultan Hasanuddin Tumenanga Ri Balla Pangkana; 12 January 1631 – 12 June 1670) was the 16th Ruler of The Sultanate of Gowa as Sombaya Ri Gowa XVI from 1653 to 1669. He was proclaimed as Indonesian National Hero on 6 November 1973. The Dutch called Sultan Hasanuddin \"the Rooster of the East\" as he was described as aggressive in battle.",
+      "en": "Sultan Hasanuddin (Sultan Hasanuddin Tumenanga Ri Balla Pangkana; 12 January 1631 – 12 June 1670) was the 16th Ruler of The Sultanate of Gowa as Sombaya Ri Gowa XVI from 1653 to 1669. He was proclaimed as Indonesian National Hero on 6 November 1973. The Dutch called Sultan Hasanuddin \"the Rooster of the East\" as he was described as aggressive in battle. ",
       "id": "Sultan Hasanuddin (Dijuluki Ayam Jantan dari Timur oleh Belanda) (12 Januari 1631 – 12 Juni 1670) adalah Sultan Gowa ke-16 dan pahlawan nasional Indonesia yang terlahir dengan nama Muhammad Bakir I Mallombasi Daeng Mattawang Karaeng Bonto Mangape. Setelah menaiki takhta, ia diberi gelar Sultan Hasanuddin, setelah meninggal ia digelar Tumenanga Ri Balla Pangkana. Karena keberaniannya, ia dijuluki De Haantjes van Het Osten oleh Belanda yang artinya Ayam Jantan dari Timur. Ia dimakamkan di Katangka, Kabupaten Gowa."
     }
   },
@@ -840,7 +840,7 @@ export const artifacts: Artifact[] = [
       "id": "Klasik & Modern"
     },
     "description": {
-      "en": "Wayang (from Javanese  ꦮꦪꦁ, wayang, ultimately from Old Javanese wayaṅ) is a traditional cultural (dramatic) performance, invented by the Javanese — the indigenous ethnic group of Indonesian island of Java, dates back to Ancient Java era. It is natively found in the cultural traditions of Southern Indonesia — more specifically, Java and Bali. Performances of wayang puppet theatre are accompanied by a gamelan orchestra in Java, and by gender wayang in Bali. The dramatic stories depict mythologies, such as episodes from the Hindu epics the Ramayana and the Mahabharata, as well as local adaptations of cultural legends.",
+      "en": "Wayang (Javanese: ꦮꦪꦁ) is a traditional form of puppet theatre play originating from the Indonesian island of Java. Wayang refers to the entire dramatic show. Sometimes the leather puppet itself is referred to as wayang. Performances of wayang puppet theatre are accompanied by a gamelan orchestra in Java, and by gender wayang in Bali.",
       "id": "Wayang (berasal dari bahasa Jawa: ꦮꦪꦁ, translit. wayang, har. 'bayangan') adalah seni pertunjukan tradisional asli Indonesia yang berasal dari Suku Jawa dan berkembang pesat di Pulau Jawa hingga menyebar luas ke berbagai wilayah di Nusantara. UNESCO, lembaga yang membawahi kebudayaan dari PBB, pada 7 November 2003 menetapkan wayang sebagai pertunjukan boneka bayangan tersohor dari Indonesia, sebuah Warisan Maha-karya Dunia yang Tak Ternilai dalam Seni Bertutur (bahasa Inggris: Masterpiece of Oral and Intangible Heritage of Humanity)."
     }
   },
