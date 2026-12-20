@@ -554,7 +554,7 @@ export const artifacts: Artifact[] = [
       "id": "Abad ke-17"
     },
     "description": {
-      "en": "Sultan Hasanuddin (Sultan Hasanuddin Tumenanga Ri Balla Pangkana; 12 January 1631 – 12 June 1670) was the 16th Ruler of The Sultanate of Gowa as Sombaya Ri Gowa XVI from 1653 to 1669. He was proclaimed as Indonesian National Hero on 6 November 1973. The Dutch called Sultan Hasanuddin \"the Rooster of the East\" as he was described as aggressive in battle. ",
+      "en": "Sultan Hasanuddin (Sultan Hasanuddin Tumenanga Ri Balla Pangkana; 12 January 1631 – 12 June 1670) was the 16th Ruler of The Sultanate of Gowa as Sombaya Ri Gowa XVI from 1653 to 1669. He was proclaimed as Indonesian National Hero on 6 November 1973. The Dutch called Sultan Hasanuddin \"the Rooster of the East\" as he was described as aggressive in battle.",
       "id": "Sultan Hasanuddin (Dijuluki Ayam Jantan dari Timur oleh Belanda) (12 Januari 1631 – 12 Juni 1670) adalah Sultan Gowa ke-16 dan pahlawan nasional Indonesia yang terlahir dengan nama Muhammad Bakir I Mallombasi Daeng Mattawang Karaeng Bonto Mangape. Setelah menaiki takhta, ia diberi gelar Sultan Hasanuddin, setelah meninggal ia digelar Tumenanga Ri Balla Pangkana. Karena keberaniannya, ia dijuluki De Haantjes van Het Osten oleh Belanda yang artinya Ayam Jantan dari Timur. Ia dimakamkan di Katangka, Kabupaten Gowa."
     }
   },
